@@ -1,0 +1,13 @@
+{
+  "search_type": "grid",
+  "n_folds": 3,
+  "total_trials": 18,
+  "best_params": {
+    "learning_rate": 0.2,
+    "max_depth": 3,
+    "n_estimators": 150
+  },
+  "best_mae": 1.4133,
+  "best_cv_mae": 1.0014,
+  "parent_run_name": "tuning-econpulse"
+}

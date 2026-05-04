@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# MLflow tracking data
+mlruns/
+
+# Saved model binaries
+models/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Env files
+.env
+*.env

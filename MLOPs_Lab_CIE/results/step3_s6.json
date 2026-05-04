@@ -1,0 +1,7 @@
+{
+  "registered_model_name": "econpulse-inflation-index-predictor",
+  "version": 1,
+  "run_id": "17a6053069534266811dfba622af987d",
+  "source_metric": "rmse",
+  "source_metric_value": 1.5656
+}

@@ -1,0 +1,20 @@
+{
+  "experiment_name": "econpulse-inflation-index",
+  "models": [
+    {
+      "name": "LinearRegression",
+      "mae": 0.7915,
+      "rmse": 0.7999,
+      "r2": 0.6094
+    },
+    {
+      "name": "GradientBoosting",
+      "mae": 1.2929,
+      "rmse": 1.4973,
+      "r2": -0.3687
+    }
+  ],
+  "best_model": "LinearRegression",
+  "best_metric_name": "rmse",
+  "best_metric_value": 0.7999
+}
